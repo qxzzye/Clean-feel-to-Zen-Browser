@@ -1,3 +1,13 @@
+Zen Clean Feel Modderation
+
+As for This .css file to work here are the requirements for it
+Make sure to turn These on In: (about:config)
+
+-toolkit.legacyUserProfileCustomizations.stylesheets = true
+-devtools.chrome.enabled = true
+-devtools.debugger.remote-enabled = true
+
+
 This Will be tuned later on!
 For any Problems Contact me.
 Zen Browser Is downloadable at: https://zen-browser.app/
